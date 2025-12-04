@@ -705,7 +705,6 @@
                     </ul>
                 </div>
             `;
-            
             // Remove pulse animation after click
             const nodes = document.querySelectorAll('.node');
             nodes.forEach(node => node.classList.remove('pulse'));
